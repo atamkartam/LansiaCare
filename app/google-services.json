@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "738429753319",
+    "project_id": "lansiacare-b12e0",
+    "storage_bucket": "lansiacare-b12e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:738429753319:android:d248b11de0c89165c2cf42",
+        "android_client_info": {
+          "package_name": "edu.atamkartam.lansiacare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASSXYPqQJ7_b_t4LVitYkmRsfjfJtNwLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

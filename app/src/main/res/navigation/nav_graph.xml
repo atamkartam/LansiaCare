@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="edu.atamkartam.lansiacare.ui.login.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="edu.atamkartam.lansiacare.ui.register.RegisterFragment"
+        android:label="Register"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_registerFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="edu.atamkartam.lansiacare.ui.dashboard.DashboardFragment"
+        android:label="Beranda"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboardFragment_to_sekolahLansiaFragment"
+            app:destination="@id/sekolahLansiaFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/kunjunganFragment"
+        android:name="edu.atamkartam.lansiacare.ui.kunjungan.KunjunganFragment"
+        android:label="Jadwal"
+        tools:layout="@layout/fragment_kunjungan" />
+
+    <fragment
+        android:id="@+id/obatReminderFragment"
+        android:name="edu.atamkartam.lansiacare.ui.obat.ObatReminderFragment"
+        android:label="Pengingat Obat"
+        tools:layout="@layout/fragment_obat_reminder" />
+
+    <fragment
+        android:id="@+id/sekolahLansiaFragment"
+        android:name="edu.atamkartam.lansiacare.ui.sekolahlansia.SekolahLansiaFragment"
+        android:label="Sekolah Lansia"
+        tools:layout="@layout/fragment_sekolah_lansia">
+        <action
+            android:id="@+id/action_sekolahLansiaFragment_to_sekolahLansiaDetailFragment"
+            app:destination="@id/sekolahLansiaDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/sekolahLansiaDetailFragment"
+        android:name="edu.atamkartam.lansiacare.ui.sekolahlansia.SekolahLansiaDetailFragment"
+        android:label="Detail Artikel"
+        tools:layout="@layout/fragment_sekolah_lansia_detail" />
+
+    <fragment
+        android:id="@+id/profilFragment"
+        android:name="edu.atamkartam.lansiacare.ui.profil.ProfilFragment"
+        android:label="Profil"
+        tools:layout="@layout/fragment_profil">
+        <action
+            android:id="@+id/action_profilFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
